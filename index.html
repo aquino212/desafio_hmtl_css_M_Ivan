@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form class="calc-caixinha" id="calc-suporte">
+            <h2>Simple Calc</h2>
+            <input type="number" id="numero-1" placeholder="Primeiro Número" required>
+            <input type="number" id="numero-2" placeholder="Segundo Número" required>
+            <select id="operation" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="add">Somar</option>
+                <option value="sub">Subtrair</option>
+                <option value="mul">Multiplicar</option>
+                <option value="div">Dividir</option>
+            </select>
+            <button type="submit">Calcular</button>
+            <p id="resultado"></p>
+        </form>
+    </div>
+</body>
+</html>
+
+

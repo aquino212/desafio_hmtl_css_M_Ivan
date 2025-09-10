@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Shadows+Into+Light&display=swap');
+
+
+body {
+    background-color: #673AB7;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-family: "Shadows Into Light", cursive;
+}
+
+.calc-caixinha {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.calc-caixinha h2 {
+    text-align: center;
+    color: #673AB7;
+    margin-bottom: 20px;
+}
+
+.calc-caixinha input, .calc-caixinha select, .calc-caixinha button {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #673AB7;
+    font-size: 16px;
+}
+
+.calc-caixinha button {
+    background-color: #9370db;
+    color: white;
+    border: none;
+}
+
+.calc-caixinha button:hover {
+    background-color: #7b68ee;
+}
+
+#resultado {
+    text-align: center;
+    color: #333;
+    margin-top: 10px;
+}
